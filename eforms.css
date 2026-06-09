@@ -1,0 +1,47 @@
+
+
+
+.nav-link:hover {
+
+  text-decoration:underline rgb(184, 184, 37);
+  
+}
+
+
+
+    .contact-wrapper {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 0 15px rgba(65, 8, 102, 0.1);
+    }
+    .form-label {
+      font-weight: 600;
+    }
+    .btn-submit {
+      width: 100%;
+      padding: 10px;
+      font-weight: 600;
+    }
+    footer {
+      background: #343a40;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      margin-top: 60px;
+    }
+    footer a {
+      color: #ffc107;
+      text-decoration: none;
+    }
+  
+ .radio-group {
+      display: flex;
+      flex-direction: column;
+    
+      
+    }
+    h2{
+      text-decoration: underline ;
+    }
+ 
